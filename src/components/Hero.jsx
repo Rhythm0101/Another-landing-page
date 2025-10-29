@@ -25,7 +25,7 @@ const Hero = () => {
 
   }, [])
 
-
+//gsap control for animation
 useGSAP(() => {
   gsap.to('#hero', { opacity: 1, delay: 2 })
   gsap.to('#cta', { opacity:1, y: -50, delay: 2 })
